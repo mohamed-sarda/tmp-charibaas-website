@@ -1,0 +1,569 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "documentation": "API Documentation",
+    "about": "About",
+    "contact": "Contact",
+    "requestDemo": "Request Demo",
+    "developers": "Developers"
+  },
+  "demo": {
+    "form": {
+      "title": "Request a Demo",
+      "description": "Discover how ChariBaas can transform your business. Schedule a personalized demonstration with our team.",
+      "representative": "I'm a representative of a",
+      "selectRepresentative": "Select organization type(s)",
+      "fintech": "Fintech",
+      "startup": "Startup",
+      "traditionalBank": "Traditional Bank",
+      "merchant": "Merchant",
+      "business": "Business",
+      "financialInstitution": "Financial Institution",
+      "other": "Other",
+      "typesSelected": "types selected",
+      "clearAll": "Clear All",
+      "name": "Name",
+      "namePlaceholder": "Enter your full name",
+      "workEmail": "Work Email",
+      "workEmailPlaceholder": "Enter your professional email",
+      "companyName": "Company Name",
+      "companyNamePlaceholder": "Enter your company name",
+      "phoneNumber": "Phone Number",
+      "phoneNumberPlaceholder": "Enter your phone number",
+      "howCanHelp": "How can ChariBaas help you?",
+      "howCanHelpPlaceholder": "Describe how our banking solutions can help your business...",
+      "howDidYouHear": "How did you hear about ChariBaas?",
+      "howDidYouHearPlaceholder": "Tell us how you discovered ChariBaas...",
+      "contactNotice": "By submitting this form, you agree to be contacted by our team to discuss your banking infrastructure needs.",
+      "requestDemo": "Request Demo",
+      "submitting": "Submitting...",
+      "successMessage": "Thank you! Your demo request has been submitted successfully. Our team will contact you soon.",
+      "errorMessage": "Sorry, there was an error submitting your request. Please try again or contact us directly."
+    }
+  },
+  "Testimonials": {
+    "title": "Testimonials",
+    "subtitle": "Our partners speak for us",
+    "TestimonialData": [
+      {
+        "id": 1,
+        "logoLight": "/images/testimonial/gleb2tujgj.png",
+        "testimonial": "Thanks to Charibaas, we were able to automate and secure our payments while enhancing the booking experience for our clients. Their modern platform and seamless integration make Charibaas an indispensable technology partner for our growth in the mobility sector.",
+        "rating": 5,
+        "author": {
+          "name": "Salaheddine Amjad",
+          "company": "VotreChauffeur.ma",
+          "designation": "General Manager",
+          "image": "/images/testimonial/images/1644176336817.jpeg"
+        }
+      },
+      {
+        "id": 2,
+        "logoLight": "/images/testimonial/groupe_dislog_logo.jpeg",
+        "testimonial": "Charibaas enabled us to move forward quickly and confidently, with a modern architecture, seamless integration, and a true growth-oriented technology partner.",
+        "rating": 5,
+        "author": {
+          "name": "Zakaria Jerrari",
+          "company": "Dislog Group",
+          "designation": "Dislog Group",
+          "image": "/images/testimonial/images/1758920577069.jpeg"
+        }
+      },
+      {
+        "id": 3,
+        "logoLight": "/images/testimonial/image.png",
+        "testimonial": "With Charibaas, we have streamlined our payments and simplified reservation management for our clients. Their fast integration and modern platform allow us to focus on delivering the unique travel experiences we promise.",
+        "rating": 5,
+        "author": {
+          "name": "Jihan Hazam",
+          "company": "Tyara.ma",
+          "designation": "General Manager",
+          "image": "/images/testimonial/images/1517426228128.jpeg"
+        }
+      },
+      {
+        "id": 4,
+        "logoLight": "/images/testimonial/zazu.png",
+        "testimonial": "Zazu is delighted with its collaboration with Chari. Their flexibility and fast integration allowed us to deliver a unique digital experience.\n Thanks to their pragmatic approach and responsiveness, we can now focus on scalability and innovation.\n Chari enabled us to move fast, efficiently, and far — with modern technology, seamless integration, and a true growth partnership.",
+        "rating": 5,
+        "author": {
+          "name": "Rinse Jacobs",
+          "company": "Zazu",
+          "designation": "Founder of Zazu",
+          "image": "/images/testimonial/images/1623311297557.jpeg"
+        }
+      },
+      {
+        "id": 5,
+        "logoLight": "/images/testimonial/lacaisse.png",
+        "testimonial": "The integration with the Chari teams went smoothly and professionally, both on the payment gateway and the payment account management sides. Their teams stand out for their responsiveness, availability, and ability to adapt to our specific needs. It’s a real pleasure to collaborate with such a dedicated and efficient partner.",
+        "rating": 5,
+        "author": {
+          "name": "Said Belkhayat",
+          "company": "Lacaisse.ma",
+          "designation": "CEO / Founder",
+          "image": "/images/testimonial/images/1739107053674.jpg"
+        }
+      }
+    ]
+  },
+
+  "about": {
+    "AboutDetails": {
+      "mission": "Our mission",
+      "missionStatement": "Accelerating Financial Inclusion in Africa",
+      "description": "Chari is a Moroccan Fintech bridging B2B e-commerce and digital finance across Francophone Africa. Our core objective is to financially empower the informal retail sector.",
+      "description2": "Launched in 2020, we initially solved supply chain issues for small neighborhood grocery stores via our mobile app. Building on this base, and after securing a payment institution license (Chari Money, regulated by Bank Al-Maghrib), we integrated an essential Fintech layer: BNPL, microloans, and payment accounts with Moroccan IBANs."
+    },
+    "OurValues": {
+      "tagline": "Our Values",
+      "heading": "The Principles Guiding Our Growth",
+      "values": {
+        "inclusion": {
+          "title": "Inclusion",
+          "desc": "Creating a functional bridge between the informal economy and the formal financial system."
+        },
+        "technicalExpertise": {
+          "title": "Technical Expertise",
+          "desc": "Operating our own secure, regulated infrastructure to ensure scalability and reliability."
+        },
+        "agilityInnovation": {
+          "title": "Agility and Innovation",
+          "desc": "Rapidly adapting our offerings to meet the specific needs of the African market."
+        }
+      }
+    },
+    "OurFinancial": {
+      "title": "Our Financial",
+      "sousTitle": "Infrastructure Platform",
+      "p1": "Chari shares its technology backbone by offering Banking-as-a-Service (Baas) to partners, including other Fintechs, banks, and e-commerce platforms.",
+      "p2": "Our Baas platform allows partners to focus on their growth while leveraging our robust financial core.",
+      "features": {
+        "Rapid": "Rapid issuance of Moroccan IBANs and virtual wallet creation.",
+        "Seamless": "Seamless integration of payments and transfers via API.",
+        "fullsupport": "Full support for KYC/AML processes."
+      }
+    }
+  },
+  "footer": {
+    "menu": "Menu",
+    "resources": "Resources",
+    "contact": "Contact",
+    "address": "Address",
+    "blog": "Blog",
+    "phone": "Phone",
+    "customerSupport": "Customer Support",
+    "email": "Email",
+    "footerText": "Charibaas is a modular Bank-as-a-Service platform that empowers fintechs and businesses to build, launch, and scale digital banking products — faster and securely.",
+    "copyright": "ChariBaas. © All Rights Reserved",
+    "termsAndConditions": "Terms & Conditions"
+  },
+  "hero": {
+    "title": "All-in-One Banking Stack",
+    "titleHighlight": "for Fintech Builders",
+    "titleHighlight1": "for Startups",
+    "titleHighlight2": "for Corporates",
+    "titleHighlight3": "for Banks",
+    "description": {
+      "start": "ChariBaas empowers your team with",
+      "flexibleApis": "flexible APIs",
+      "modularComponents": "modular banking components",
+      "restLineBreak": ", and all the infrastructure you need to move \n          fast — securely, with full control."
+    },
+    "ctaTalkToTeam": "Talk to our team",
+    "ctaDiscoverServices": "Discover our services"
+  },
+  "contact": {
+    "title": "Have a question?",
+    "subtitle": "Need information?",
+    "description": "Need information, assistance, or have questions? Choose the communication channel that suits you best",
+    "address": "Address",
+    "email": "Email",
+    "phone": "Phone",
+    "form": {
+      "title": "Send us a message",
+      "description": "Fill out the form below and we will get back to you as soon as possible.",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Your full name",
+      "emailAddress": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What is the subject of your message?",
+      "message": "Message",
+      "messagePlaceholder": "Describe your request in detail...",
+      "privacyNotice": "By submitting this form, you agree that your data will be used to respond to your request in accordance with our privacy policy.",
+      "sendMessage": "Send Message"
+    }
+  },
+
+  "cta": {
+    "title": "Have a question? Need information?",
+    "description": "Need information, assistance, or have questions? Choose the communication channel that suits you best",
+    "contactUs": "Contact Us"
+  },
+  "faq": {
+    "title": "Have a question? We have the answer",
+    "description": "Below you will find important information as well as answers to frequently asked questions",
+    "frequentlyAskedQuestions": "Frequently Asked Questions",
+    "faqData": [
+      {
+        "id": 1,
+        "question": "What is Chari Baas and how will it accelerate my business?",
+        "answer": "It is a Banking-as-a-Service platform allowing you to integrate financial features via API. We significantly cut your time-to-market and infrastructure costs by providing a robust banking foundation."
+      },
+      {
+        "id": 2,
+        "question": "Which specific financial services can I integrate via your API?",
+        "answer": "You can integrate core services: digital wallets, payments (cash-in, cash-out, transfers), card issuing and management, KYC compliance tools, and merchant services."
+      },
+      {
+        "id": 3,
+        "question": "Is the platform compliant with Moroccan regulations and fully secure?",
+        "answer": "Absolutely. ChariBaas is fully compliant with current Moroccan industry regulations, security best practices, and data protection standards to ensure safe and reliable operations."
+      },
+      {
+        "id": 4,
+        "question": "How fast can we go live (integration and deployment)?",
+        "answer": "Integration is fast and guided. We provide the APIs, technical documentation, and an immediate sandbox testing environment to ensure a smooth and swift deployment."
+      },
+      {
+        "id": 5,
+        "question": "Can I develop and use my own front-end applications?",
+        "answer": "Yes, you retain control. ChariBaas only provides the necessary back-end APIs, allowing your own front-end applications to seamlessly connect to the platform."
+      },
+      {
+        "id": 6,
+        "question": "Is the offering modular? Can I choose only specific services?",
+        "answer": "Yes, the offering is fully modular. You only select and pay for the specific services or modules that perfectly match your business requirements."
+      },
+      {
+        "id": 7,
+        "question": "What types of businesses can benefit from ChariBaas's services?",
+        "answer": "Our services are ideal for fintech startups, banks, microfinance institutions, telecoms, e-commerce companies, and any business aiming to provide financial services to their customers."
+      },
+      {
+        "id": 8,
+        "question": "How can ChariBaas benefit my business?",
+        "answer": "ChariBaas helps you reduce time-to-market, cut infrastructure costs, and provide secure, scalable financial services. It enables you to focus on your business growth while leveraging a robust banking-as-a-service platform."
+      },
+      {
+        "id": 9,
+        "question": "Can non-Moroccan entities be onboarded?",
+        "answer": "No. Chari is authorized to onboard only Moroccan-registered legal entities."
+      },
+      {
+        "id": 10,
+        "question": "How does the integration process work?",
+        "answer": "Integration is straightforward and guided by our team. We provide APIs, technical documentation, sandbox testing, and dedicated support to ensure smooth and fast deployment."
+      },
+      {
+        "id": 11,
+        "question": "What is the onboarding process like for new clients?",
+        "answer": "Our onboarding process is streamlined and efficient. Our team will guide you step by step, from documentation and compliance to sandbox testing and live deployment, ensuring smooth integration."
+      },
+      {
+        "id": 12,
+        "question": "What is a principal agent?",
+        "answer": "A principal agent is an authorized partner who represents and operates on behalf of ChariBaas, offering financial services and managing sub-agents or clients under its supervision."
+      },
+      {
+        "id": 13,
+        "question": "How to become a principal agent?",
+        "answer": "To become a principal agent, you must apply through our partnership program. Once approved, you will undergo an onboarding and compliance process before being granted access to manage operations and sub-agents."
+      },
+      {
+        "id": 14,
+        "question": "Do you offer white label financial products?",
+        "answer": "Yes, ChariBaas offers white label solutions, enabling you to launch financial services entirely under your own brand."
+      },
+      {
+        "id": 15,
+        "question": "Does ChariBaas offer customer support and technical assistance?",
+        "answer": "Yes, we provide dedicated customer support and technical assistance. Our team is available to resolve queries, troubleshoot issues, and ensure seamless operations."
+      },
+      {
+        "id": 16,
+        "question": "How does pricing work for ChariBaas services?",
+        "answer": "Pricing is flexible and depends on the modules you choose, transaction volumes, and the service model (standard or white label). We offer tailored packages to match the specific needs of your business."
+      }
+    ]
+  },
+  "dataIntegration": {
+    "title": "Data Integration",
+    "currency": "MAD",
+    "badge": "vs last month",
+    "cards": {
+      "totalTransactionVolume": {
+        "title": "Total Transaction Volume",
+        "desc": "Compared to the last month"
+      },
+      "accountBalances": {
+        "title": "Account Balances",
+        "desc": "Compared to the last month"
+      },
+      "totalRevenue": {
+        "title": "Total Revenue Generated",
+        "desc": "Compared to the last month"
+      }
+    },
+    "chart": {
+      "title": "Monthly Transaction Volume",
+      "subtitle": "Last 7 days performance"
+    }
+  },
+  "processInstallation": {
+    "titleLine1": "Follow the minimalistic steps",
+    "titleLine2": "of installation",
+    "steps": {
+      "requestDemo": {
+        "title": "Request a Demo",
+        "desc": "Schedule a call to discover the platform and its features."
+      },
+      "onboardingCompliance": {
+        "title": "Onboarding & Compliance",
+        "desc": "Submit your KYB documents and, if applicable, become a Principal Agent."
+      },
+      "signAgreement": {
+        "title": "Sign the Agreement",
+        "desc": "Validate and sign the contract to secure the partnership."
+      },
+      "integrationSetup": {
+        "title": "Integration Setup",
+        "desc": "Complete the integration form and configure your access to our APIs."
+      },
+      "testSandbox": {
+        "title": "Test in Sandbox",
+        "desc": "Run tests in a secure environment to validate your workflows."
+      },
+      "goLive": {
+        "title": "Go Live",
+        "desc": "Start using our financial products."
+      }
+    }
+  },
+  "baasService": {
+    "titleLine1": "An all-in-one banking suite",
+    "titleLine2": "ready to be integrated using our APIs"
+  },
+  "vision": {
+    "titleStart": "Why choose",
+    "titleBrand": "ChariBaas",
+    "titleEnd": "?",
+    "intro": "Until recently, launching a banking solution meant long delays, high costs, and rigid infrastructure.",
+    "introHighlightStart": "With",
+    "introHighlightBrand": "ChariBaas",
+    "introHighlightEnd": ", Everything Changes.",
+    "bullets": {
+      "fastGTM": {
+        "title": "Fast Go-To-Market",
+        "desc": "Launch your digital banking offer in just 1-3 months."
+      },
+      "secure": {
+        "title": "Secure & Compliant by Design",
+        "desc": "Private cloud, ISO 27001 certified, 99.99% uptime."
+      },
+      "modular": {
+        "title": "Modular & API-First",
+        "desc": "Activate only what you need, connect everything you want."
+      },
+      "innovation": {
+        "title": "Innovation, every step of the way",
+        "desc": "Bi-monthly updates keep your platform ahead of the curve."
+      }
+    },
+    "cta": "Start Your Journey"
+  },
+  "clients": {
+    "title": "The world’s best companies trust aplio.",
+    "subtitle": "Trusted by thousands of companies across 50+ countries",
+    "cta": "Start your Journey"
+  },
+  "blog": {
+    "recentNews": "Our recent news & insights"
+  },
+  "ServicePage": {
+    "title": "Everything you need, in a fully-featured digital banking suite",
+    "description": "ChariBaaS is a modular Banking-as-a-Service platform that empowers fintechs and businesses to build, launch, and scale digital banking products — faster and securely.",
+    "ourServices": "Our Services",
+    "whatToExpect": "What to Expect"
+  },
+  "ServiceData": [
+    {
+      "id": 1,
+      "slug": "Accounts",
+      "title": "Payment Accounts & Wallets",
+      "excerpt": "Compliant payment accounts & wallets to hold and store customer deposits, with Moroccan IBANs",
+      "featureImage": [],
+      "description": "Charibaas provides the essential, compliant infrastructure to power your core financial services. Our Payment Accounts and Digital Wallets are the secure, regulatory-compliant foundation for your customers to hold and store their deposits. Each account is instantly provisioned with a dedicated Moroccan IBAN, guaranteeing full interoperability with the local banking system (Bank-Al-Maghrib).",
+      "serviceTitle": "This service is more than just a place to hold money; it's a complete toolkit for managing funds:",
+      "images": [
+        "/images/services/tmp/Mobile Placeholder-cropped.svg",
+        "/images/services/tmp/Transactions.svg",
+        "/images/services/tmp/Cash-in par carte bancaire.svg"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Segregated Accounts: We ensure regulatory compliance and security by providing ring-fenced accounts for client funds."
+        },
+        {
+          "item": "Real-Time Balances: Instant access to account balances and transaction history via robust APIs, ensuring a frictionless user experience."
+        },
+        {
+          "item": "Settlement Engine: Automated, high-frequency settlement processes to manage funds across various internal and external accounts, ensuring liquidity and precision."
+        },
+        {
+          "item": "Local and International Readiness: Accounts are ready for both domestic transfers and future cross-border payment capabilities."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "Onboarding-KYC-KYB",
+      "title": "Onboarding KYC / KYB",
+      "excerpt": "Onboard customers in minutes — securely and compliantly. .\nAutomate KYC, assess risk, and manage eligibility with customizable profiles for individuals, and merchants.",
+      "featureImage": ["/images/services/tmp/KYC.png"],
+      "description": "Charibaas offers a sophisticated, API-first Onboarding Engine that drastically reduces customer friction. Our unified solution for KYC (Know Your Customer) and KYB (Know Your Business) enables you to bring new users and companies onto your platform securely and compliantly, often in under five minutes.",
+      "serviceTitle": "Key features include:",
+      "images": ["/images/services/KYC.png"],
+      "serviceExpectationList": [
+        {
+          "item": "Automated Identity Verification: Use document-scanning, facial recognition, and database checks to instantly verify the identity of individuals and company representatives."
+        },
+        {
+          "item": "Customizable Risk Scoring: Define your own eligibility criteria and risk parameters with customizable profiles, allowing you to tailor the onboarding journey for high-value individuals, SMEs, or large corporates."
+        },
+        {
+          "item": "Compliance and Sanctions Screening: Continuous and real-time screening against local and international watchlists, PEP (Politically Exposed Persons) databases, and sanctions lists, ensuring adherence to Moroccan anti-money laundering (AML) regulations."
+        },
+        {
+          "item": "Lifecycle Management: Beyond initial onboarding, we provide tools to manage the ongoing KYC/KYB lifecycle, including scheduled re-verifications and dynamic risk reassessments."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "Payments-and-Bank-Transfers",
+      "title": "Payments and Bank Transfers",
+      "excerpt": "Simplify money movement with fast, secure APIs for payments, bank transfers, and refunds. Enable seamless experiences — from mobile top-ups and bill payments to payouts and account-to-account transfers.",
+      "featureImage": [],
+      "description": "Simplify and accelerate money movement with the Charibaas Payments API Suite. We offer a comprehensive set of fast, secure, and resilient APIs that seamlessly integrate into your application, allowing you to enable diverse and fluid payment experiences—from essential utility payments to large-scale business payouts.",
+      "serviceTitle": "Our versatile payment rails include:",
+      "images": [
+        "/images/services/tmp/Cash-in par carte bancaire2.svg",
+        "/images/services/tmp/Cashin lien paiement.svg",
+        "/images/services/tmp/Mes beneficiaires.svg",
+        "/images/services/tmp/Bill Payment.svg"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Instant Transfers (P2P & P2B): Facilitate immediate money transfers between internal and external accounts."
+        },
+        {
+          "item": "Direct Debit and Credit: Offer recurring payment solutions for subscriptions, loan repayments, and bill collections."
+        },
+        {
+          "item": "Payouts: Effortlessly process payments for salary disbursements, vendor payments, or commission payouts, complete with detailed reconciliation reports."
+        },
+        {
+          "item": "Security and Compliance: All transactions are routed through fully licensed and secure channels, adhering to strict data encryption and fraud monitoring protocols."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "Cards-issuing-and-management",
+      "title": "Cards issuing and management",
+      "icon": "/images/services/icons/credit-card.svg",
+      "excerpt": "Issue branded physical cards instantly.\n Enhance your customer experience with seamless APIs and a built-in Card Management System.",
+      "featureImage": ["/images/services/tmp/CARDS1.png", "/images/services/tmp/CARDS2.png"],
+      "description": "Empower your brand with a tangible financial product. Charibaas provides an end-to-end solution for Card Issuing and Management, allowing you to instantly issue branded physical and virtual cards to your customers. Enhance your user experience with a powerful, flexible infrastructure that gives you full control over the card program.",
+      "serviceTitle": "Key functionalities include:",
+      "images": [
+        "/images/services/tmp/Screenshot 2025-09-03 134031.png",
+        "/images/services/tmp/Screenshot 2025-09-03 133916.png"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Instant Issuance: Provision virtual cards instantly upon account opening and manage the ordering and fulfillment of personalized physical cards."
+        },
+        {
+          "item": "Built-in Card Management System (CMS): Our robust APIs allow your customers to manage their cards directly through your app—from setting PINs and viewing statements to instantly freezing and unfreezing the card."
+        },
+        {
+          "item": "Customizable Authorization Rules: Define spending limits, merchant category restrictions, and geographical controls in real-time to mitigate fraud and offer tailored card products."
+        },
+        {
+          "item": "Transaction Enrichment: Clean, categorized, and enhanced transaction data to provide your users with clear insights into their spending."
+        },
+        {
+          "item": "Seamless Integration: Fully integrated with our Payment Accounts and Settlements to ensure funds are instantly available for card use."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "Accounting-and-settlement",
+      "icon": "/images/services/icons/deal.svg",
+      "title": "Accounting and settlement",
+      "featureImage": [
+        "/images/services/tmp/Accounting.png",
+        "/images/services/tmp/Accounting2.png"
+      ],
+      "excerpt": "Manage multi-currency accounts, automate settlements, and generate compliant reports for the Moroccan Central Bank, all from a single platform.",
+      "description": "Stop managing financial complexity across disparate systems. The Charibaas platform acts as a single source of truth for all your financial operations, offering advanced Accounting and Settlement automation. This service is engineered to manage complexity while ensuring total compliance with local regulatory requirements.",
+      "serviceTitle": "Core capabilities for financial control:",
+      "images": ["/images/services/tmp/designsanstitre.png"],
+      "serviceExpectationList": [
+        {
+          "item": "Multi-Currency Account Management: Manage and reconcile accounts in various currencies, simplifying international operations and foreign exchange handling."
+        },
+        {
+          "item": "Automated General Ledger (GL) Postings: Transactions are automatically mapped and posted to a double-entry ledger in real-time, eliminating manual errors and speeding up month-end close."
+        },
+        {
+          "item": "Bank-Al-Maghrib Compliant Reporting: Instantly generate the required regulatory reports, including cash flow statements, balance sheets, and transaction archives, specifically formatted to meet the strict reporting standards of the Moroccan Central Bank."
+        },
+        {
+          "item": "Escrow and Safeguarding Management: Tools to manage and track safeguarded client funds, critical for meeting licensing obligations."
+        },
+        {
+          "item": "Simplified Reconciliation: Automated matching of transactions, settlements, and bank statements, drastically reducing operational overhead."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "Acquiring",
+      "title": "Acquiring",
+      "excerpt": "One gateway for all payments. \n Accept online and in-person payments, automate payouts, and grow with a flexible, compliant solution.",
+      "featureImage": [
+        "/images/services/tmp/Acquiring.png",
+        "/images/services/tmp/Acquiring2.png"
+      ],
+      "description": "Open a single, powerful gateway to accept all forms of customer payments. Our Acquiring service is a flexible, compliant solution that consolidates online and in-person payment acceptance, automating payouts and providing the foundation for growth across all your sales channels.",
+      "serviceTitle": "Features for maximizing revenue acceptance:",
+      "item": "Omni-Channel Payment Acceptance: Accept a full range of payment methods, including major card schemes (Visa, Mastercard), local Moroccan schemes, and alternative payment methods.",
+      "subItems": [
+        "Online: Secure payment links, hosted payment pages, and embeddable widgets for e-commerce.",
+        "In-Person (POS/mPOS): Solutions for physical storefronts, seamlessly integrated with your back-end."
+      ],
+      "images": [
+        "/images/services/tmp/Screenshot 2025-09-03 134244.png",
+        "/images/services/tmp/Screenshot 2025-09-03 134259.png"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Automated Payouts and Reconciliation: Funds from transactions are automatically settled into your designated accounts, with detailed reports to streamline reconciliation and financial tracking."
+        },
+        {
+          "item": "Advanced Fraud Protection: Leverage machine learning to detect and mitigate fraudulent transactions in real-time, maximizing approval rates while minimizing chargeback risk."
+        },
+        {
+          "item": "Developer-Friendly APIs: Simple integration that allows for rapid deployment and customization of the payment flow within your application."
+        }
+      ]
+    }
+  ]
+}

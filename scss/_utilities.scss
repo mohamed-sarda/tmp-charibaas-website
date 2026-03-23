@@ -1,0 +1,72 @@
+@layer utilities {
+  .container {
+    @apply mx-auto max-1xl:px-5 1xl:max-w-[1290px];
+  }
+  .container-fluid {
+    @apply w-full  px-4 1xl:mx-auto;
+  }
+  .stop-color {
+    stop-color: theme('colors.gray.200');
+  }
+  .stop-color-dark {
+    stop-color: theme('colors.gray.darkGradient');
+  }
+  .badge {
+    @apply mb-2 inline-block rounded-full border border-primary bg-primary/10 px-3 py-1 text-sm leading-6 text-primary;
+    &-primary {
+      @apply bg-primary text-sm font-medium text-paragraph dark:text-paragraph;
+    }
+  }
+}
+
+.boxShadow {
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+/* Modal Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.recharts-wrapper *:focus {
+  outline: none !important;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-slideInUp {
+  animation: slideInUp 0.5s ease-out forwards;
+}

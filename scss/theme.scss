@@ -1,0 +1,15 @@
+@use 'tailwind';
+@use 'typography';
+@use 'utilities';
+@use 'mixins';
+@use 'button';
+@use 'common';
+@use 'blog';
+
+@font-face {
+  font-family: 'Omnes';
+  src:
+    url('/fonts/omnes/Omnes-Regular.woff2') format('woff2'),
+    url('/fonts/omnes/Omnes-Regular.woff') format('woff');
+  font-display: swap;
+}

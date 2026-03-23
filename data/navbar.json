@@ -1,0 +1,44 @@
+{
+  "menuData": {
+    "logoLight": "/images/logo.png",
+    "logoDark": "/images/logo.png",
+    "menuContent": [
+      {
+        "id": 1,
+        "titleKey": "home",
+        "path": "/",
+        "newTab": false
+      },
+      {
+        "id": 2,
+        "titleKey": "services",
+        "path": "/services",
+        "newTab": false
+      },
+      {
+        "id": 3,
+        "titleKey": "blog",
+        "path": "/blog",
+        "newTab": false
+      },
+      {
+        "id": 4,
+        "titleKey": "about",
+        "path": "/about",
+        "newTab": false
+      },
+      {
+        "id": 5,
+        "titleKey": "contact",
+        "path": "/contact",
+        "newTab": false
+      },
+      {
+        "id": 6,
+        "titleKey": "documentation",
+        "path": "https://chari.money/",
+        "newTab": false
+      }
+    ]
+  }
+}

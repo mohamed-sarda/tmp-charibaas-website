@@ -1,0 +1,562 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "services": "Services",
+    "blog": "Blog",
+    "documentation": "Documentation API",
+    "about": "À propos",
+    "contact": "Contact",
+    "requestDemo": "Demander une démo",
+    "developers": "Développeurs"
+  },
+  "demo": {
+    "form": {
+      "title": "Demander une démonstration",
+      "description": "Découvrez comment ChariBaas peut transformer votre entreprise. Planifiez une démonstration personnalisée avec notre équipe.",
+      "representative": "Je représente une",
+      "selectRepresentative": "Sélectionnez le(s) type(s) d'organisation",
+      "fintech": "Fintech",
+      "startup": "Startup",
+      "traditionalBank": "Banque",
+      "merchant": "Marchand / Détaillant",
+      "business": "Entreprise / Société",
+      "financialInstitution": "Institution Financière",
+      "other": "Autre",
+      "typesSelected": "types sélectionnés",
+      "clearAll": "Tout effacer",
+      "name": "Nom",
+      "namePlaceholder": "Entrez votre nom complet",
+      "workEmail": "Email Professionnel",
+      "workEmailPlaceholder": "Entrez votre email professionnel",
+      "companyName": "Nom de l'entreprise",
+      "companyNamePlaceholder": "Entrez le nom de votre entreprise",
+      "phoneNumber": "Numéro de téléphone",
+      "phoneNumberPlaceholder": "Entrez votre numéro de téléphone",
+      "howCanHelp": "Comment ChariBaas peut-il vous aider?",
+      "howCanHelpPlaceholder": "Décrivez comment nos solutions bancaires peuvent aider votre entreprise...",
+      "howDidYouHear": "Comment avez-vous entendu parler de ChariBaas?",
+      "howDidYouHearPlaceholder": "Dites-nous comment vous avez découvert ChariBaas...",
+      "contactNotice": "En soumettant ce formulaire, vous acceptez d'être contacté par notre équipe pour discuter de vos besoins en infrastructure bancaire.",
+      "requestDemo": "Demander une démo",
+      "submitting": "Envoi en cours...",
+      "successMessage": "Merci ! Votre demande de démo a été soumise avec succès. Notre équipe vous contactera bientôt.",
+      "errorMessage": "Désolé, il y a eu une erreur lors de la soumission de votre demande. Veuillez réessayer ou nous contacter directement."
+    }
+  },
+  "Testimonials": {
+    "title": "Témoignages",
+    "subtitle": "La parole à nos partenaires",
+    "TestimonialData": [
+      {
+        "id": 1,
+        "logoLight": "/images/testimonial/gleb2tujgj.png",
+        "testimonial": "Grâce à Charibaas, nous avons pu automatiser et sécuriser nos paiements tout en améliorant l’expérience de réservation pour nos clients. Leur plateforme moderne et leur intégration transparente font de Charibaas un partenaire technologique indispensable pour notre croissance dans le secteur de la mobilité.",
+        "rating": 5,
+        "author": {
+          "name": "Salaheddine Amjad",
+          "company": "VotreChauffeur.ma",
+          "designation": "General Manager",
+          "image": "/images/testimonial/images/1644176336817.jpeg"
+        }
+      },
+      {
+        "id": 2,
+        "logoLight": "/images/testimonial/groupe_dislog_logo.jpeg",
+        "testimonial": "Charibaas nous a permis d’avancer vite et sereinement, avec une architecture moderne, une intégration sans friction et un véritable partenaire technologique orienté croissance.",
+        "rating": 5,
+        "author": {
+          "name": "Zakaria Jerrari",
+          "company": "Dislog Group",
+          "designation": "Dislog Group",
+          "image": "/images/testimonial/images/1758920577069.jpeg"
+        }
+      },
+      {
+        "id": 3,
+        "logoLight": "/images/testimonial/image.png",
+        "testimonial": "Avec Charibaas, nous avons pu fluidifier nos paiements et simplifier la gestion des réservations pour nos clients. Leur intégration rapide et leur plateforme moderne nous permettent de nous concentrer sur l’expérience voyage unique que nous offrons.",
+        "rating": 5,
+        "author": {
+          "name": "Jihan Hazam",
+          "company": "Tyara.ma",
+          "designation": "General Manager",
+          "image": "/images/testimonial/images/1517426228128.jpeg"
+        }
+      },
+      {
+        "id": 4,
+        "logoLight": "/images/testimonial/zazu.png",
+        "testimonial": "Zazu est ravi de sa collaboration avec Chari. Leur flexibilité et la rapidité d’intégration nous ont permis d’offrir une expérience digitale inédite.\n Grâce à leur approche pragmatique et leur réactivité, nous pouvons désormais nous concentrer sur la scalabilité et l’innovation.\n Chari nous a permis d’aller vite, bien et loin: une tech moderne, une intégration simple, un vrai partenaire de croissance.",
+        "rating": 5,
+        "author": {
+          "name": "Rinse Jacobs",
+          "company": "Zazu",
+          "designation": "Founder of Zazu",
+          "image": "/images/testimonial/images/1623311297557.jpeg"
+        }
+      },
+      {
+        "id": 5,
+        "logoLight": "/images/testimonial/lacaisse.png",
+        "testimonial": "L’intégration avec les équipes de Chari s’est déroulée de manière fluide et professionnelle, aussi bien sur la gateway de paiement que sur la gestion des comptes de paiement. Leurs équipes se distinguent par leur réactivité, leur disponibilité et leur capacité d’adaptation à nos besoins spécifiques. C’est un réel plaisir de collaborer avec un partenaire aussi engagé et efficace.",
+        "rating": 5,
+        "author": {
+          "name": "Said Belkhayat",
+          "company": "Lacaisse.ma",
+          "designation": "CEO / Founder",
+          "image": "/images/testimonial/images/1739107053674.jpg"
+        }
+      }
+    ]
+  },
+
+  "about": {
+    "AboutDetails": {
+      "mission": "Notre Mission",
+      "missionStatement": "Accélérer l'inclusion financière en Afrique",
+      "description": "Chari est une Fintech marocaine agissant comme un pont entre l'e-commerce B2B et la finance numérique en Afrique francophone. Notre objectif est d'émanciper financièrement le commerce informel.",
+      "description2": "Lancée en 2020, nous avons d'abord résolu l'approvisionnement des épiceries de quartier via notre application mobile. Forts de cette base, nous avons obtenu une licence d'établissement de paiement (Chari Money, régulée par Bank Al-Maghrib) pour intégrer une couche Fintech essentielle : BNPL, microcrédits et comptes de paiement avec IBANs marocains."
+    },
+    "OurValues": {
+      "tagline": "Nos Valeurs",
+      "heading": "Les Principes qui Guident Notre Croissance",
+      "values": {
+        "inclusion": {
+          "title": "Inclusion",
+          "desc": "Créer une passerelle fonctionnelle entre l'économie informelle et le système financier formel."
+        },
+        "technicalExpertise": {
+          "title": "Expertise Technique",
+          "desc": "Opérer notre propre infrastructure sécurisée et réglementée, garantissant fiabilité et évolutivité."
+        },
+        "agilityInnovation": {
+          "title": "Agilité et Innovation",
+          "desc": "Adapter rapidement notre offre pour répondre aux besoins spécifiques du marché ."
+        }
+      }
+    },
+    "OurFinancial": {
+      "title": "Notre Plateforme d'",
+      "sousTitle": "Infrastructure Financière",
+      "p1": "Chari partage son socle technologique en offrant des services de Banking-as-a-Service (Baas) à ses partenaires (Fintechs, banques, etc.).",
+      "p2": "Le Baas permet à nos partenaires de se concentrer sur leur croissance, en s'appuyant sur notre infrastructure financière robuste.",
+      "features": {
+        "Rapid": "Émission rapide d'IBANs marocains et création de wallets virtuels.",
+        "Seamless": "Intégration transparente des paiements et des transferts via API.",
+        "fullsupport": "Support des processus de KYC/AML."
+      }
+    }
+  },
+  "footer": {
+    "menu": "Menu",
+    "resources": "Ressources",
+    "Blog": "Blog",
+    "contact": "Contact",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "customerSupport": "Assistance Client",
+    "email": "Email",
+    "footerText": "Charibaas est une plateforme Bank-as-a-Service modulaire qui permet aux fintechs et aux entreprises de créer, lancer et faire évoluer des produits bancaires numériques — plus rapidement et en toute sécurité.",
+    "copyright": "ChariBaas. © Tous droits réservés",
+    "termsAndConditions": "Conditions Générales"
+  },
+  "hero": {
+    "title": "La solution bancaire complète",
+    "titleHighlight": "pour les innovateurs fintech",
+    "titleHighlight1": "pour les startups",
+    "titleHighlight2": "pour les corporates",
+    "titleHighlight3": "pour les banques",
+    "description": {
+      "start": "ChariBaas donne à votre équipe",
+      "flexibleApis": "des APIs flexibles",
+      "modularComponents": "des composants bancaires modulaires",
+      "restLineBreak": ", et toute l'infrastructure dont vous avez besoin pour avancer \n          rapidement — en toute sécurité, avec un contrôle total."
+    },
+    "ctaTalkToTeam": "Parler à notre équipe",
+    "ctaDiscoverServices": "Découvrir nos services"
+  },
+  "contact": {
+    "title": "Une question?",
+    "subtitle": "Besoin d'information?",
+    "description": "Vous avez besoin d'information, d'assistance ou vous avez des questions, choisissez le canal qui vous convient",
+    "address": "Adresse",
+    "email": "Email",
+    "phone": "Téléphone",
+    "form": {
+      "title": "Envoyez-nous un message",
+      "description": "Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.",
+      "fullName": "Nom complet",
+      "fullNamePlaceholder": "Votre nom complet",
+      "emailAddress": "Adresse email",
+      "emailPlaceholder": "votre@email.com",
+      "subject": "Sujet",
+      "subjectPlaceholder": "Quel est le sujet de votre message?",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre demande en détail...",
+      "privacyNotice": "En soumettant ce formulaire, vous acceptez que vos données soient utilisées pour répondre à votre demande conformément à notre politique de confidentialité.",
+      "sendMessage": "Envoyer le message"
+    }
+  },
+
+  "cta": {
+    "title": "Une question ? Besoin d'information ?",
+    "description": "Vous avez besoin d'information, d'assistance ou vous avez des questions, choisissez le canal qui convient",
+    "contactUs": "Contactez-nous"
+  },
+  "faq": {
+    "title": "Une question ? Nous avons la réponse",
+    "description": "Vous trouverez ci-dessous des informations importantes ainsi que les réponses aux questions fréquemment posées",
+    "frequentlyAskedQuestions": "Foire Aux Questions",
+    "faqData": [
+      {
+        "id": 1,
+        "question": "Qu'est-ce que Chari BaaS et en quoi cela accélère-t-il mon business ?",
+        "answer": "C'est une plateforme Banking-as-a-Service qui vous permet d'intégrer des fonctionnalités financières via API. Nous réduisons votre temps de mise sur le marché et vos coûts d'infrastructure en vous fournissant une base bancaire solide."
+      },
+      {
+        "id": 2,
+        "question": "Quels services financiers précis puis-je intégrer via votre API ?",
+        "answer": "Vous pouvez intégrer les services essentiels : porte-monnaie électroniques, paiements (cash-in, cash-out, virements), émission et gestion de cartes, outils de conformité KYC, et services marchands."
+      },
+      {
+        "id": 3,
+        "question": "La plateforme est-elle conforme aux réglementations marocaines et sécurisée ?",
+        "answer": "Absolument. ChariBaas est en conformité avec les réglementations sectorielles marocaines en vigueur, les meilleures pratiques de sécurité et les normes de protection des données pour des opérations fiables."
+      },
+      {
+        "id": 4,
+        "question": "En combien de temps peut-on être opérationnel (intégration et déploiement) ?",
+        "answer": "L'intégration est rapide et guidée. Nous fournissons les API, la documentation technique et un environnement de test (sandbox) immédiat pour un déploiement fluide."
+      },
+      {
+        "id": 5,
+        "question": "Puis-je développer mes propres applications front-end ?",
+        "answer": "Oui, vous gardez le contrôle. ChariBaas fournit uniquement les APIs back-end nécessaires pour que vos propres applications front-end se connectent de manière transparente à la plateforme."
+      },
+      {
+        "id": 6,
+        "question": "Est-ce que l'offre est modulaire ? Est-ce possible de choisir uniquement certains services ?",
+        "answer": "Oui, l'offre est entièrement modulaire. Vous ne sélectionnez et ne payez que pour les services ou les modules financiers qui correspondent précisément à votre besoin métier."
+      },
+      {
+        "id": 7,
+        "question": "Quels types d'entreprises peuvent bénéficier des services de ChariBaas ?",
+        "answer": "Nos services sont idéaux pour les startups de la Fintech, les banques, les institutions de microfinance, les entreprises de télécommunications, les entreprises d'e-commerce, et toute entreprise souhaitant offrir des services financiers à ses clients."
+      },
+      {
+        "id": 8,
+        "question": "Quel est l'avantage de ChariBaas pour mon entreprise ?",
+        "answer": "ChariBaas vous aide à réduire votre temps de mise sur le marché (time-to-market), à diminuer les coûts d'infrastructure et à fournir des services financiers sécurisés et évolutifs. Cela vous permet de vous concentrer sur la croissance de votre activité tout en tirant parti d'une plateforme Baas robuste."
+      },
+      {
+        "id": 9,
+        "question": "Les entités non-marocaines peuvent-elles être intégrées ?",
+        "answer": "Non. Chari est uniquement autorisé à intégrer des entités juridiques enregistrées au Maroc."
+      },
+      {
+        "id": 10,
+        "question": "Comment fonctionne le processus d'intégration ?",
+        "answer": "L'intégration est simple et guidée par notre équipe. Nous fournissons les API, la documentation technique, un environnement de test (sandbox), ainsi qu'un support dédié pour assurer un déploiement rapide et fluide."
+      },
+      {
+        "id": 11,
+        "question": "Quel est le processus d'intégration pour les nouveaux clients ?",
+        "answer": "Notre processus est rationalisé et efficace. Notre équipe vous guide étape par étape, de la documentation et de la conformité aux tests en sandbox et au déploiement en direct, garantissant une intégration fluide."
+      },
+      {
+        "id": 12,
+        "question": "Qu'est-ce qu'un agent principal ?",
+        "answer": "Un agent principal est un partenaire autorisé qui représente et opère pour le compte de ChariBaas. Il offre des services financiers et gère ses propres sous-agents ou clients sous sa supervision."
+      },
+      {
+        "id": 13,
+        "question": "Comment devenir un agent principal ?",
+        "answer": "Pour devenir un agent principal, vous devez postuler via notre programme de partenariat. Une fois approuvé, vous suivrez un processus d'intégration et de conformité avant d'obtenir l'accès pour gérer les opérations et les sous-agents."
+      },
+      {
+        "id": 14,
+        "question": "Est-ce que ChariBaas peut être délivré en marque blanche (white label) ?",
+        "answer": "Oui, la plateforme peut être livrée en marque blanche, vous permettant d'offrir l'ensemble des services financiers sous votre propre marque sans avoir à développer une infrastructure complexe."
+      },
+      {
+        "id": 15,
+        "question": "Proposez-vous un support client et une assistance technique ?",
+        "answer": "Oui, nous fournissons un support client dédié et une assistance technique complète. Notre équipe est disponible pour résoudre les requêtes et assurer un fonctionnement sans faille."
+      },
+      {
+        "id": 16,
+        "question": "Comment fonctionne la tarification des services ChariBaas ?",
+        "answer": "La tarification est flexible et dépend des modules que vous choisissez, des volumes de transactions et du modèle de service (standard ou marque blanche). Nous proposons des forfaits sur mesure pour répondre aux besoins spécifiques de votre entreprise."
+      }
+    ]
+  },
+  "dataIntegration": {
+    "title": "Intégration des données",
+    "currency": "MAD",
+    "badge": "vs le mois dernier",
+    "cards": {
+      "totalTransactionVolume": {
+        "title": "Volume total des transactions",
+        "desc": "Par rapport au mois dernier"
+      },
+      "accountBalances": {
+        "title": "Soldes des comptes",
+        "desc": "Par rapport au mois dernier"
+      },
+      "totalRevenue": {
+        "title": "Revenu total généré",
+        "desc": "Par rapport au mois dernier"
+      }
+    },
+    "chart": {
+      "title": "Volume mensuel des transactions",
+      "subtitle": "Performance des 7 derniers jours"
+    }
+  },
+  "processInstallation": {
+    "titleLine1": "Suivez les étapes minimalistes",
+    "titleLine2": "d'installation",
+    "steps": {
+      "requestDemo": {
+        "title": "Demander une démo",
+        "desc": "Planifiez un appel pour découvrir la plateforme et ses fonctionnalités."
+      },
+      "onboardingCompliance": {
+        "title": "Onboarding & Conformité",
+        "desc": "Fournissez vos documents KYC et devenez Agent Principal."
+      },
+      "signAgreement": {
+        "title": "Signer le contrat",
+        "desc": "Validez et signez l'accord pour officialiser le partenariat."
+      },
+      "integrationSetup": {
+        "title": "Mise en place de l'intégration",
+        "desc": "Complétez le formulaire d'intégration et configurez vos accès API."
+      },
+      "testSandbox": {
+        "title": "Tester en environnement sandbox",
+        "desc": "Effectuez vos tests dans un espace sécurisé pour valider vos workflow."
+      },
+      "goLive": {
+        "title": "Passer en production",
+        "desc": "Commencez à utiliser nos produits financiers."
+      }
+    }
+  },
+  "baasService": {
+    "titleLine1": "Une suite bancaire tout-en-un",
+    "titleLine2": "prête à être intégrée"
+  },
+  "vision": {
+    "titleStart": "Pourquoi choisir",
+    "titleBrand": "ChariBaas",
+    "titleEnd": "?",
+    "intro": "Jusqu'à récemment, lancer une solution bancaire signifiait de longs délais, des coûts élevés et une infrastructure rigide.",
+    "introHighlightStart": "Avec",
+    "introHighlightBrand": "ChariBaas",
+    "introHighlightEnd": ", tout change.",
+    "bullets": {
+      "fastGTM": {
+        "title": "Go-to-market rapide",
+        "desc": "Lancez votre offre de banque digitale en 2 à 3 mois."
+      },
+      "secure": {
+        "title": "Sécurisé et conforme par conception",
+        "desc": "Cloud privé, certifié ISO 27001, disponibilité 99,99%."
+      },
+      "modular": {
+        "title": "Modulaire et API-First",
+        "desc": "Activez uniquement ce dont vous avez besoin, connectez tout ce que vous voulez."
+      },
+      "innovation": {
+        "title": "L’innovation, en continu",
+        "desc": "Des mises à jour bimensuelles maintiennent votre plateforme à la pointe."
+      }
+    },
+    "cta": "Commencez votre aventure"
+  },
+  "clients": {
+    "title": "Les meilleures entreprises au monde font confiance à aplio.",
+    "subtitle": "Plébiscité par des milliers d'entreprises dans 50+ pays",
+    "cta": "Commencez votre aventure"
+  },
+  "blog": {
+    "recentNews": "Nos actualités et insights récents"
+  },
+  "ServicePage": {
+    "title": "Tout ce dont vous avez besoin, dans une suite bancaire complète",
+    "description": "ChariBaaS est une plateforme Bank-as-a-Service modulaire qui permet aux fintechs et aux entreprises de créer, lancer et faire évoluer des produits bancaires numériques — plus rapidement et en toute sécurité.",
+    "ourServices": "Nos services",
+    "whatToExpect": "À quoi s'attendre"
+  },
+  "ServiceData": [
+    {
+      "id": 1,
+      "slug": "Accounts",
+      "title": "Comptes de paiement et portefeuilles",
+      "excerpt": "Comptes de paiement et portefeuilles conformes pour détenir et stocker les dépôts clients, avec IBANs marocains",
+      "featureImage": "/images/services/service-single1.png",
+      "images": [
+        "/images/services/tmp/Mobile Placeholder-cropped.svg",
+        "/images/services/tmp/Transactions.svg",
+        "/images/services/tmp/Cash-in par carte bancaire.svg"
+      ],
+      "description": "Fournissez les fondations financières. Charibaas offre des comptes de paiement et portefeuilles numériques conformes avec un IBAN Marocain dédié pour détenir les dépôts de vos clients. Profitez d'une infrastructure sécurisée pour la gestion des fonds, le règlement automatisé, et l'interopérabilité totale avec le système bancaire local (Bank-Al-Maghrib).",
+      "serviceTitle": "Ce service est bien plus qu'un simple lieu de conservation des fonds ; c'est une trousse d'outils complète pour la gestion des finances :",
+      "serviceExpectationList": [
+        {
+          "item": "Comptes Ségrégués : Nous assurons la conformité réglementaire et la sécurité en fournissant des comptes cloisonnés pour les fonds des clients."
+        },
+        {
+          "item": "Soldes en Temps Réel : Accès instantané aux soldes de compte et à l'historique des transactions via des API robustes, garantissant une expérience utilisateur fluide."
+        },
+        {
+          "item": "Moteur de Règlement : Processus de règlement automatisés et à haute fréquence pour gérer les fonds entre divers comptes internes et externes, assurant liquidité et précision."
+        },
+        {
+          "item": "Prêt pour le Local et l'International : Les comptes sont prêts pour les transferts domestiques et sont conçus pour les futures capacités de paiement transfrontalier."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "Onboarding-KYC-KYB",
+      "title": "Intégration KYC / KYB",
+      "excerpt": "Intégrez les clients en quelques minutes — de manière sécurisée et conforme.\nAutomatisez le KYC, évaluez les risques et gérez l'éligibilité avec des profils personnalisables pour les particuliers et les marchands.",
+      "featureImage": "/images/services/service-single1.png",
+      "description": "Transformez l'onboarding en minutes. Notre moteur API-first unifié gère le KYC (individus) et le KYB (entreprises) pour une intégration rapide et sécurisée. Automatisez la vérification d'identité, appliquez une notation de risque personnalisable, et assurez une conformité AML/LBC continue grâce à un filtrage en temps réel des listes de sanctions.",
+      "serviceTitle": "Les fonctionnalités clés incluent :",
+      "images": ["/images/services/KYC.png"],
+      "serviceExpectationList": [
+        {
+          "item": "Automated Identity Verification: Use document-scanning, facial recognition, and database checks to instantly verify the identity of individuals and company representatives."
+        },
+        {
+          "item": "Customizable Risk Scoring: Define your own eligibility criteria and risk parameters with customizable profiles, allowing you to tailor the onboarding journey for high-value individuals, SMEs, or large corporates."
+        },
+        {
+          "item": "Compliance and Sanctions Screening: Continuous and real-time screening against local and international watchlists, PEP (Politically Exposed Persons) databases, and sanctions lists, ensuring adherence to Moroccan anti-money laundering (AML) regulations."
+        },
+        {
+          "item": "Lifecycle Management: Beyond initial onboarding, we provide tools to manage the ongoing KYC/KYB lifecycle, including scheduled re-verifications and dynamic risk reassessments."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "Payments-and-Bank-Transfers",
+      "title": "Paiements et Virements bancaires",
+      "excerpt": "Simplifiez les flux financiers grâce à des API rapides et sécurisées pour les paiements, les virements bancaires et les remboursements. Offrez des expériences fluides — du rechargement mobile et du paiement de factures jusqu’aux payouts et aux transferts de compte à compte.",
+      "featureImage": "/images/services/service-single1.png",
+      "description": "Simplifiez et accélérez la circulation de l'argent. Notre suite d'API de paiement permet des expériences fluides : transferts P2P instantanés, paiements de masse (payouts), prélèvements directs, et intégration des paiements de factures et recharges mobiles. Déplacez les fonds rapidement et en toute sécurité via des rails de paiement entièrement sécurisés.",
+      "serviceTitle": "Nos rails de paiement polyvalents incluent :",
+      "images": [
+        "/images/services/tmp/Cash-in par carte bancaire2.svg",
+        "/images/services/tmp/Cashin lien paiement.svg",
+        "/images/services/tmp/Mes beneficiaires.svg",
+        "/images/services/tmp/Bill Payment.svg"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Transferts Instantanés (P2P & P2B) : Facilitez les transferts d'argent immédiats entre comptes internes et externes."
+        },
+        {
+          "item": "Prélèvement et Crédit Directs : Offrez des solutions de paiement récurrent pour les abonnements, les remboursements de prêts et la collecte de factures."
+        },
+        {
+          "item": "Paiements de Masse (Bulk Payouts) : Traitez sans effort des milliers de paiements simultanément pour les salaires, les paiements aux fournisseurs ou les commissions, avec des rapports de rapprochement détaillés."
+        },
+        {
+          "item": "Sécurité et Conformité : Toutes les transactions sont acheminées via des canaux entièrement sous licence et sécurisés, adhérant à des protocoles stricts de chiffrement des données et de surveillance de la fraude."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "Cards-issuing-and-management",
+      "title": "Émission et gestion de cartes",
+      "icon": "/images/services/icons/credit-card.svg",
+      "excerpt": "Émettez instantanément des cartes physiques personnalisées.\nAméliorez l'expérience client avec des APIs fluides et un système de gestion de cartes intégré.",
+      "featureImage": "/images/services/service-single1.png",
+      "description": "Lancez votre propre programme de cartes. Émettez instantanément des cartes physiques et virtuelles personnalisées à votre marque. Nos API vous donnent un contrôle total sur la gestion des cartes : définition des règles d'autorisation en temps réel, gestion des codes PIN, et gel/dégel instantané. Donnez à vos clients un outil tangible et puissant.",
+      "serviceTitle": "Les fonctionnalités clés incluent :",
+      "images": [
+        "/images/services/tmp/Screenshot 2025-09-03 134031.png",
+        "/images/services/tmp/Screenshot 2025-09-03 133916.png"
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Émission Instantanée : Provisionnement de cartes virtuelles instantanément lors de l'ouverture du compte et gestion de la commande et de l'exécution des cartes physiques personnalisées."
+        },
+        {
+          "item": "Système de Gestion de Cartes (CMS) Intégré : Nos API robustes permettent à vos clients de gérer leurs cartes directement via votre application — de la définition des codes PIN et la consultation des relevés au gel et dégel instantanés de la carte."
+        },
+        {
+          "item": "Règles d'Autorisation Personnalisables : Définissez des limites de dépenses, des restrictions de catégorie de commerçants et des contrôles géographiques en temps réel pour atténuer la fraude et proposer des produits de carte sur mesure."
+        },
+        {
+          "item": "Enrichissement des Transactions : Données de transaction nettoyées, catégorisées et enrichies pour fournir à vos utilisateurs des informations claires sur leurs dépenses."
+        },
+        {
+          "item": "Intégration Transparente : Entièrement intégré à nos Comptes de Paiement et Règlements pour garantir que les fonds sont instantanément disponibles pour l'utilisation de la carte."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "Accounting-and-settlement",
+      "icon": "/images/services/icons/deal.svg",
+      "title": "Comptabilité et règlement",
+      "excerpt": "Gérez les comptes multi-devises, automatisez les règlements et générez des rapports conformes pour la Banque Centrale Marocaine, le tout depuis une seule plateforme.",
+      "description": "Maîtrisez votre complexité financière. La plateforme Charibaas est votre unique source de vérité, automatisant la saisie au Grand Livre et simplifiant la gestion multi-devises. Notre service garantit une conformité totale, notamment par la génération instantanée de rapports réglementaires prêts pour Bank-Al-Maghrib.",
+      "serviceTitle": "Capacités fondamentales pour le contrôle financier :",
+      "images": ["/images/services/tmp/designsanstitre.png"],
+      "serviceExpectationList": [
+        {
+          "item": "Gestion de Comptes Multi-Devises : Gérez et rapprochez les comptes dans diverses devises, simplifiant les opérations internationales et la gestion des changes."
+        },
+        {
+          "item": "Saisie Automatisée du Grand Livre (GL) : Les transactions sont automatiquement mappées et enregistrées dans un grand livre à double entrée en temps réel, éliminant les erreurs manuelles et accélérant la clôture de fin de mois."
+        },
+        {
+          "item": "Rapports Conformes à Bank-Al-Maghrib : Générez instantanément les rapports réglementaires requis, y compris les tableaux de flux de trésorerie, les bilans et les archives de transactions, spécifiquement formatés pour répondre aux normes strictes de la Banque Centrale Marocaine."
+        },
+        {
+          "item": "Gestion de l'Entiercement et de la Sauvegarde : Outils pour gérer et suivre les fonds clients sauvegardés, critiques pour respecter les obligations de licence."
+        },
+        {
+          "item": "Rapprochement Simplifié : Correspondance automatisée des transactions, des règlements et des relevés bancaires, réduisant considérablement les frais généraux d'exploitation."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "Acquisition",
+      "title": "Acquisition",
+      "excerpt": "Une passerelle pour tous les paiements.\nAcceptez les paiements en ligne et en personne, automatisez les versements et développez votre activité avec une solution flexible et conforme.",
+      "featureImage": "/images/services/service-single1.png",
+      "description": "Acceptez tous les paiements via une seule passerelle. Notre solution d'Acquisition est flexible et consolidée, permettant l'acceptation des paiements en ligne (e-commerce) et en personne (PDV/mPDV). Bénéficiez du règlement automatisé des fonds, d'une intégration facile, et d'une protection avancée contre la fraude pour maximiser vos taux d'approbation.",
+      "serviceTitle": "Fonctionnalités pour maximiser l'acceptation des revenus :",
+      "images": [
+        "/images/services/tmp/Screenshot 2025-09-03 134244.png",
+        "/images/services/tmp/Screenshot 2025-09-03 134259.png"
+      ],
+      "item": "Acceptation des Paiements Omni-Canal : Acceptez une gamme complète de méthodes de paiement, y compris les principaux systèmes de cartes (Visa, Mastercard), les systèmes marocains locaux et les méthodes de paiement alternatives.",
+      "subItems": [
+        "En Ligne : Liens de paiement sécurisés, pages de paiement hébergées et widgets intégrables pour le commerce électronique.",
+        "En Personne : Solutions pour les points de vente physiques, intégrées de manière transparente à votre back-office."
+      ],
+      "serviceExpectationList": [
+        {
+          "item": "Paiements et Rapprochement Automatisés : Les fonds provenant des transactions sont automatiquement réglés sur vos comptes désignés, avec des rapports détaillés pour rationaliser le rapprochement et le suivi financier."
+        },
+        {
+          "item": "Protection Avancée contre la Fraude : Exploitez l'apprentissage automatique pour détecter et atténuer les transactions frauduleuses en temps réel, maximisant les taux d'approbation tout en minimisant les risques de rétrofacturation."
+        },
+        {
+          "item": "API Conviviales pour les Développeurs : Intégration simple qui permet un déploiement et une personnalisation rapides du flux de paiement au sein de votre application."
+        }
+      ]
+    }
+  ]
+}
